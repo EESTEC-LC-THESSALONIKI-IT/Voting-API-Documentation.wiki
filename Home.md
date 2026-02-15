@@ -1,7 +1,7 @@
 ## Voting App Technical Requirements
 ### 1. Introduction
  When developing a web service of this scale the challenge isn't just to avoid syntax and runtime errors, it's organizing the directories in a way that is easy to maintain by the developers after you. 
- This guide provides a structured approach to creatiing and mainting the API for the LC.
+ This guide provides a structured approach to creating and mainting the API for the LC.
 
 ### 2. Document Structure Overview
 - Executive Summary
@@ -33,7 +33,7 @@ API type REST. Monolithic Structure (One Database, one API). The monolithic stru
 
 **Technology Stack:**
 - Java EE (Enterprise Edition), Spring Boot, JPA (Hibernate), Spring Security (JWT)
-- SQL, MySQL DBMS (local environment)
+- SQL, MySQL DBMS (DataBase Management System) _for local environment_
 - HTTP requests, HTTP sessions
 - *CLOUD INFRASTRUCTURE TO BE DECIDED*
 
